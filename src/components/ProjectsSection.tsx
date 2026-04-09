@@ -15,7 +15,7 @@ const projects: Project[] = [
     description:
       "A professional AI-powered email marketing automation platform that streamlines high-conversion outreach with real-time analytics and a dark mode dashboard.",
     tech: ["React", "Node.js", "Python", "AI/ML"],
-    link: "https://github.com/Rohith-125/Inbox-d---Intelligent-Email-Campaigns-with-AI",
+    link: "https://github.com/Rohith-125/Inbox-d",
   },
   {
     title: "Kleio.ai",
