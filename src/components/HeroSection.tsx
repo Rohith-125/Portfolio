@@ -1,4 +1,4 @@
-import { ArrowDown, Code2, Sparkles, FileDown } from "lucide-react";
+import { Code2, Sparkles, FileDown } from "lucide-react";
 
 const HeroSection = () => {
   return (
@@ -60,19 +60,6 @@ const HeroSection = () => {
           >
             <FileDown className="w-4 h-4" />
             Resume
-          </a>
-        </div>
-
-        {/* Scroll indicator */}
-        <div className="absolute bottom-12 left-1/2 -translate-x-1/2 animate-fade-up animation-delay-800">
-          <a
-            href="#about"
-            className="flex flex-col items-center gap-2 text-muted-foreground hover:text-primary transition-colors duration-300"
-          >
-            <span className="text-xs font-outfit uppercase tracking-widest">
-              Scroll
-            </span>
-            <ArrowDown className="w-5 h-5 animate-bounce" />
           </a>
         </div>
       </div>
