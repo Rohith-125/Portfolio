@@ -25,6 +25,13 @@ const projects: Project[] = [
     link: "https://github.com/Rohith-125/Kleio.ai",
   },
   {
+    title: "Repmetrics",
+    description:
+      "A strength and body recomposition dashboard that logs workouts, body weight and steps, charts estimated 1RM progress, and flags training plateaus automatically.",
+    tech: ["Python", "Flask", "SQLite", "Chart.js"],
+    link: "https://github.com/Rohith-125/Repmetric",
+  },
+  {
     title: "More Projects",
     description:
       "Exciting new projects are in development. Stay tuned for innovative solutions that push the boundaries of web and AI technologies.",
@@ -124,7 +131,7 @@ const ProjectsSection = () => {
           </p>
         </div>
 
-        <div className="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
+        <div className="grid md:grid-cols-2 gap-6">
           {projects.map((project, index) => (
             <ProjectCard key={project.title} project={project} index={index} />
           ))}
