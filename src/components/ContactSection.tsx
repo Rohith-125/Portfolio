@@ -46,32 +46,36 @@ const ContactSection = () => {
 
         <div 
           ref={contentRef}
-          className={`glass-panel glow-border p-8 md:p-12 transition-all duration-700 delay-100 ${
+          className={`glass-panel glow-border p-8 md:p-12 transition-all duration-700 ${
             contentVisible ? "opacity-100 scale-100" : "opacity-0 scale-95"
           }`}
         >
           <div className="grid md:grid-cols-3 gap-6 mb-10">
             {socialLinks.map((social, index) => (
-              <a
+              <div
                 key={social.label}
-                href={social.href}
-                target={social.label !== "Email" ? "_blank" : undefined}
-                rel={social.label !== "Email" ? "noopener noreferrer" : undefined}
-                className={`group flex flex-col items-center p-6 rounded-xl bg-muted/20 border border-border/20 hover:border-primary/30 hover:bg-primary/5 transition-all duration-500 ${
+                className={`grid transition-all duration-500 ${
                   contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
                 }`}
                 style={{ transitionDelay: `${index * 100 + 200}ms` }}
               >
-                <div className="p-4 rounded-xl bg-muted/30 border border-border/30 mb-4 group-hover:border-primary/30 group-hover:bg-primary/10 transition-all duration-300">
-                  <social.icon className="w-6 h-6 text-muted-foreground group-hover:text-primary transition-colors duration-300" />
-                </div>
-                <span className="font-rajdhani font-semibold text-foreground mb-1">
-                  {social.label}
-                </span>
-                <span className="text-sm text-muted-foreground text-center break-all">
-                  {social.value}
-                </span>
-              </a>
+                <a
+                  href={social.href}
+                  target={social.label !== "Email" ? "_blank" : undefined}
+                  rel={social.label !== "Email" ? "noopener noreferrer" : undefined}
+                  className="group flex flex-col items-center p-6 rounded-xl bg-muted/20 border border-border/20 hover:border-primary/30 hover:bg-primary/5 transition-all duration-300"
+                >
+                  <div className="p-4 rounded-xl bg-muted/30 border border-border/30 mb-4 group-hover:border-primary/30 group-hover:bg-primary/10 transition-all duration-300">
+                    <social.icon className="w-6 h-6 text-muted-foreground group-hover:text-primary transition-colors duration-300" />
+                  </div>
+                  <span className="font-rajdhani font-semibold text-foreground mb-1">
+                    {social.label}
+                  </span>
+                  <span className="text-sm text-muted-foreground text-center break-all">
+                    {social.value}
+                  </span>
+                </a>
+              </div>
             ))}
           </div>
 

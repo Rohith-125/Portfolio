@@ -51,19 +51,21 @@ const AboutSection = () => {
             {highlights.map((item, index) => (
               <div
                 key={index}
-                className={`glass-panel glow-border px-5 py-4 flex items-center gap-3 group cursor-default transition-all duration-500 ${
+                className={`flex transition-all duration-500 ${
                   contentVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
                 }`}
                 style={{ transitionDelay: `${index * 100 + 300}ms` }}
               >
-                <item.icon className="w-5 h-5 text-primary group-hover:scale-110 transition-transform duration-300" />
-                <div>
-                  <p className="font-rajdhani font-semibold text-foreground">
-                    {item.title}
-                  </p>
-                  <p className="text-xs text-muted-foreground">
-                    {item.description}
-                  </p>
+                <div className="glass-panel glow-border px-5 py-4 flex items-center gap-3 group cursor-default">
+                  <item.icon className="w-5 h-5 text-primary group-hover:scale-110 transition-transform duration-300" />
+                  <div>
+                    <p className="font-rajdhani font-semibold text-foreground">
+                      {item.title}
+                    </p>
+                    <p className="text-xs text-muted-foreground">
+                      {item.description}
+                    </p>
+                  </div>
                 </div>
               </div>
             ))}

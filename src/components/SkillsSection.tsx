@@ -44,14 +44,15 @@ const SkillsSection = () => {
             </div>
             <div className="flex flex-wrap gap-3">
               {languages.map((lang, index) => (
+                // Wrapper handles the entrance delay, so the tag's hover is not delayed
                 <span
                   key={lang}
-                  className={`skill-tag transition-all duration-500 ${
+                  className={`inline-flex transition-all duration-500 ${
                     langVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
                   }`}
                   style={{ transitionDelay: `${index * 100 + 200}ms` }}
                 >
-                  {lang}
+                  <span className="skill-tag">{lang}</span>
                 </span>
               ))}
             </div>
@@ -60,7 +61,7 @@ const SkillsSection = () => {
           {/* Tools & Frameworks */}
           <div 
             ref={toolsRef}
-            className={`glass-panel glow-border p-8 transition-all duration-700 delay-100 ${
+            className={`glass-panel glow-border p-8 transition-all duration-700 ${
               toolsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-10"
             }`}
           >
@@ -76,12 +77,12 @@ const SkillsSection = () => {
               {tools.map((tool, index) => (
                 <span
                   key={tool}
-                  className={`skill-tag transition-all duration-500 ${
+                  className={`inline-flex transition-all duration-500 ${
                     toolsVisible ? "opacity-100 translate-y-0" : "opacity-0 translate-y-4"
                   }`}
                   style={{ transitionDelay: `${index * 100 + 200}ms` }}
                 >
-                  {tool}
+                  <span className="skill-tag">{tool}</span>
                 </span>
               ))}
             </div>
