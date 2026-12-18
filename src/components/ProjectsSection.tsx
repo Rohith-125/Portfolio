@@ -32,6 +32,13 @@ const projects: Project[] = [
     link: "https://github.com/Rohith-125/Repmetric",
   },
   {
+    title: "ArchMap",
+    description:
+      "A local-first architectural mapper for Python codebases. It parses repos with AST, builds a dependency graph, computes complexity and coupling metrics, detects circular imports, and visualizes everything in an interactive React Flow dashboard.",
+    tech: ["Python", "React", "TypeScript", "React Flow"],
+    link: "https://github.com/Rohith-125/ArchMap",
+  },
+  {
     title: "More Projects",
     description:
       "Exciting new projects are in development. Stay tuned for innovative solutions that push the boundaries of web and AI technologies.",
